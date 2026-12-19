@@ -7,6 +7,7 @@ tags:
   - csharp
   - advance-csharp
   - data-structure
+draft: true
 ---
 > [!summary] TL;DR
 > Menutup minggu pertama bootcamp dengan beralih ke materi *Advanced C#*. Sesi diawali dengan pemaparan dari Mas Akmal sebelum beralih ke *self-paced learning*. Tantangan logika di hari terakhir minggu ini adalah mengimplementasikan struktur data *Circular Queue*.

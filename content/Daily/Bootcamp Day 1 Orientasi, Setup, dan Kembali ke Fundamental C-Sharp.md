@@ -7,6 +7,7 @@ tags:
   - dotnet
   - csharp
   - git
+draft: true
 ---
 > [!summary] TL;DR
 > Hari pertama di Formulatrix! Dimulai dengan perkenalan bersama 8 rekan *engineer* lainnya dan *office tour* (dengan aturan kerahasiaan ketat, *no pictures allowed!*). Sisa hari dihabiskan untuk *setup environment* di laptop perusahaan, integrasi GitHub, dan mengupas kembali fundamental C# dengan kacamata standar *enterprise*.

@@ -6,6 +6,7 @@ tags:
   - csharp
   - advance-csharp
   - algorithm
+draft: true
 ---
 > [!summary] TL;DR
 > Membuka minggu kedua dengan melanjutkan *self-paced learning* untuk *Advanced C#*. Progres pemahaman semakin terlihat dengan perolehan skor kuis 42/50. Hari ini juga ditutup dengan *logic exercise* berupa ekspansi dari "FooBar" menjadi "FooBarJazz". Besok bersiap untuk masuk ke fundamental *framework* dan pengumuman *individual project*.

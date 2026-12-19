@@ -6,6 +6,7 @@ tags:
   - formulatrix
   - csharp
   - career
+draft: true
 ---
 > [!summary] TL;DR
 > Menyelesaikan materi *Creating Types in C#* yang ditutup dengan kuis evaluasi (skor 35/50). Sejam sebelum pulang, kami mendapat sesi *sharing* yang sangat *insightful* dari Mas Arga, Senior Software Engineer (Backend), yang banyak membahas dinamika kerja lintas divisi, *work-life balance*, dan tanggung jawab dalam menulis kode.

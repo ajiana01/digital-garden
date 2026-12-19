@@ -5,6 +5,7 @@ tags:
   - software-engineering
   - formulatrix
   - csharp
+draft: true
 ---
 > [!summary] TL;DR
 > Hari ketiga berfokus pada OOP dan fondasi pembuatan tipe data di C# (*Creating Types*). Sesi dibuka dengan penjelasan dan Q&A bersama Mas Akmal, kemudian dilanjutkan dengan *self-paced learning*. Konsisten mengerjakan seluruh kuis opsional per topik, dan diakhiri dengan *logic exercise* mengenai struktur data *Stack*.
