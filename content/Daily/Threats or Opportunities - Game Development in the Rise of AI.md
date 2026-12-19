@@ -52,6 +52,8 @@ Membahas penggunaan **RAG (*Retrieval-Augmented Generation*)** untuk membangun f
 - Jika ada data progresi dari setiap pemain, data tersebut diambil melalui *database* atau *backend game API*.
 - Kedua sumber data tersebut diolah oleh *orchestrator* untuk dikirimkan ke LLM, sehingga jawaban yang diterima pemain tetap akurat, tidak halusinasi, dan tidak keluar dari konteks game.
 
+![[Screenshot from 2026-12-19 22-39-26.webp|Sesi Talkshow Ajat Darojat (MongoDB), Q&A peserta, dan Panel Discussion|480]]
+
 ### Talkshow 2: Human in the Loop — Memanfaatkan AI Tanpa Kehilangan Taste
 **Pembicara:** Andi Suryawan (Outmind Studio)
 
@@ -67,6 +69,8 @@ Membahas penggunaan **RAG (*Retrieval-Augmented Generation*)** untuk membangun f
 
 ### Panel Discussion: AI Survival Playbook — Bertahan di Gelombang Game Buatan AI
 **Panelis:** Kevin Sutrisno (Fat Raccoon Games), Syahla Tameera / Kak Lala (Toge Productions) | **Moderator:** Wafi Harowa (VP @ IGGI)
+
+![[Screenshot from 2026-12-19 22-38-50.webp|Panel Discussion bersama Kevin Sutrisno, Syahla Tameera (Kak Lala), dan Wafi Harowa|480]]
 
 #### 1. AI Assist dalam Pengembangan & Reputasi Studio
 - **Fat Raccoon Games** juga menggunakan AI *assist* dalam pengembangan game, tetapi mayoritas hanya pada bagian *programming* dan bukan di bagian *art*.
@@ -84,6 +88,8 @@ Membahas penggunaan **RAG (*Retrieval-Augmented Generation*)** untuk membangun f
 - Salah satu dampaknya, posisi *entry-level* kini semakin sulit masuk ke industri karena pekerjaan dasar dapat digantikan oleh AI yang lebih murah.
 - Sebaliknya, *game designer* tradisional tidak lagi sekadar mendesain untuk tim, melainkan juga harus mampu menyusun [[Game Design Document|GDD]] yang benar-benar dipahami oleh AI dan dieksekusi sesuai desain yang dibuat—peran ini disebut **Technical Designer**.
 - Ke depannya, belum ada yang tahu bagaimana perkembangan AI akan kembali mengubah industri, termasuk apakah profesi *game dev* akan menjadi usang (*obsolete*) atau tidak. Mau tidak mau, langkah terbaik saat ini adalah **segera membuat dan merilis game kita secepat mungkin**.
+
+![[Screenshot from 2026-12-19 22-38-08.webp|Dokumentasi peserta, foto bersama, dan sesi networking acara IGGI x MongoDB|480]]
 
 ### Refleksi Pribadi
 > [!note] Catatan Pribadi
@@ -127,6 +133,8 @@ Covered the use of **RAG (Retrieval-Augmented Generation)** to build an in-game 
 - Whenever there is per-player progression data, it is retrieved through the database or game backend API.
 - Both sources are processed by an orchestrator before being passed to the LLM, ensuring the answer delivered to the player stays accurate, free of hallucinations, and within context.
 
+![[Screenshot from 2026-12-19 22-39-26.webp|Ajat Darojat (MongoDB) Talkshow Q&A, audience Q&A, and Panel Discussion|480]]
+
 ### Talkshow 2: Human in the Loop — How to Utilize AI without Losing Taste
 **Speaker:** Andi Suryawan (Outmind Studio)
 
@@ -142,6 +150,8 @@ Covered the use of **RAG (Retrieval-Augmented Generation)** to build an in-game 
 
 ### Panel Discussion: AI Survival Playbook — Surviving in the Wave of AI-Made Games
 **Panelists:** Kevin Sutrisno (Fat Raccoon Games), Syahla Tameera / Kak Lala (Toge Productions) | **Moderator:** Wafi Harowa (VP @ IGGI)
+
+![[Screenshot from 2026-12-19 22-38-50.webp|Panel Discussion with Kevin Sutrisno, Syahla Tameera (Kak Lala), and Wafi Harowa|480]]
 
 #### 1. AI Assist in Development & Studio Reputation
 - **Fat Raccoon Games** also uses AI assist in game development, mostly on the programming side rather than art.
@@ -159,6 +169,8 @@ Covered the use of **RAG (Retrieval-Augmented Generation)** to build an in-game 
 - One consequence is that entry-level roles are now much harder to break into because basic tasks can be replaced by cheaper AI.
 - Conversely, traditional game designers no longer just design for human teams—they must also craft a [[Game Design Document|GDD]] that AI can genuinely understand and execute faithfully to the intended design; this role is called a **Technical Designer**.
 - Looking ahead, nobody knows how future AI advancements will reshape the industry again, or whether game development itself could become obsolete. Either way, the most practical move right now is to **build and release our games as soon as possible**.
+
+![[Screenshot from 2026-12-19 22-38-08.webp|IGGI x MongoDB event attendees, group photo, and networking session|480]]
 
 ### Personal Reflections
 > [!note] Personal Notes
