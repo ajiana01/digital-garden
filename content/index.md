@@ -45,6 +45,9 @@ This site serves as my living portfolio and technical devlog. Feel free to explo
 * [[Agate Academy]] - Game Programmer Trainee.
 * [[Bangkit Academy]] - Mobile Development Cohort.
 
+### 📝 Daily & Event Notes
+* [[Threats or Opportunities - Game Development in the Rise of AI]] - IGGI x MongoDB event notes (ID & EN) on RAG AI game assistants, human-in-the-loop workflows, and surviving the AI wave.
+
 ---
 
 > *"Looking to bring my passion for interactive storytelling and optimized gameplay to a dynamic game studio."*
